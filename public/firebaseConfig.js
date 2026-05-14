@@ -1,11 +1,10 @@
 const firebaseConfig = {
-    apiKey: "AIzaSyBnyTSJNB9SOsx1-RPySp7OOzEOK06rM0c",
-    authDomain: "info1601-booksapp.firebaseapp.com",
-    projectId: "info1601-booksapp",
-    storageBucket: "info1601-booksapp.firebasestorage.app",
-    messagingSenderId: "568459881258",
-    appId: "1:568459881258:web:a37d518df9686e77120c53"
-  };
+  apiKey: "AIzaSyB_UnSrwEl7kXPQLwGFNSothocBO9I4NCQ",
+  authDomain: "infolab9-55232.firebaseapp.com",
+  projectId: "infolab9-55232",
+  storageBucket: "infolab9-55232.firebasestorage.app",
+  messagingSenderId: "93867428482",
+  appId: "1:93867428482:web:f275f579409a59ebb3029b"
+};
 
-
-  export default firebaseConfig;
+export default firebaseConfig;
